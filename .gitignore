@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environments & IDE
+.venv/
+.env
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Data generated locally (dataset auto-downloads in app/train)
+data/
+
+# Streamlit
+.streamlit/secrets.toml
+
+
